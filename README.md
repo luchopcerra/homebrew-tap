@@ -1,0 +1,1 @@
+# Lazyinfra Homebrew Tap
