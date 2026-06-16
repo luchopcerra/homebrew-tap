@@ -5,20 +5,20 @@
 class Lazyinfra < Formula
   desc "A fast, keyboard-driven AWS Serverless TUI"
   homepage "https://github.com/luchopcerra/lazyinfra"
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.2.1/lazyinfra_0.2.1_darwin_amd64.tar.gz"
-      sha256 "ed945bf8941060136d7573fa5efdc205e77bc41d6d3721629b3195db6f8f132e"
+      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.3.0/lazyinfra_0.3.0_darwin_amd64.tar.gz"
+      sha256 "efb5497e5168dd51ee650589bbf944457690a71caac94d1434d73f7664ccfa3e"
 
       define_method(:install) do
         bin.install "lazyinfra"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.2.1/lazyinfra_0.2.1_darwin_arm64.tar.gz"
-      sha256 "68249ff9b512c90bb87975ca16c5654a42f800df1120db47b0cf7aab3a87509b"
+      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.3.0/lazyinfra_0.3.0_darwin_arm64.tar.gz"
+      sha256 "1bd7c21645c682b6654fafedbcc8f2e0e190eea591a343ae8bae08e910238353"
 
       define_method(:install) do
         bin.install "lazyinfra"
@@ -28,15 +28,15 @@ class Lazyinfra < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.2.1/lazyinfra_0.2.1_linux_amd64.tar.gz"
-      sha256 "ff45cbd2d6642d9585952c9e2cffa26374d496110c72bc125787d496a0bbf355"
+      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.3.0/lazyinfra_0.3.0_linux_amd64.tar.gz"
+      sha256 "96e4c92fa73f887052628517d21af4605b26c22da9fdae870b9d5c8d58b86ca7"
       define_method(:install) do
         bin.install "lazyinfra"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.2.1/lazyinfra_0.2.1_linux_arm64.tar.gz"
-      sha256 "49469c7b8336171aa6832ebf5e14a280c136f70e487b9870da0eb2ec259d4996"
+      url "https://github.com/luchopcerra/lazyinfra/releases/download/v0.3.0/lazyinfra_0.3.0_linux_arm64.tar.gz"
+      sha256 "40dc67e9a8cfa668bde194a1fe338d8de38d879bfad26db7bd67334e1f7961fc"
       define_method(:install) do
         bin.install "lazyinfra"
       end
